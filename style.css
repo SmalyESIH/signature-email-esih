@@ -1,0 +1,222 @@
+/* ==========================================
+   SIGNATURE PROFESSIONNELLE
+   Smaly Fabrice CUPIDON
+========================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    background:#edf2f7;
+
+    font-family:Segoe UI, Arial, Helvetica, sans-serif;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    min-height:100vh;
+
+    padding:30px;
+
+}
+
+/* Carte */
+
+.signature{
+
+    width:900px;
+
+    background:#ffffff;
+
+    border-radius:15px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.15);
+
+    border-left:8px solid #003b80;
+
+    overflow:hidden;
+
+}
+
+/* Tableau */
+
+.signature table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+}
+
+/* Colonnes */
+
+.signature td{
+
+    vertical-align:middle;
+
+    padding:25px;
+
+}
+
+/* =====================
+        PHOTO
+===================== */
+
+.photo{
+
+    width:160px;
+
+    text-align:center;
+
+}
+
+.photo img{
+
+    width:120px;
+
+    height:120px;
+
+    object-fit:cover;
+
+    border-radius:50%;
+
+    border:4px solid #003b80;
+
+}
+
+/* =====================
+      INFORMATIONS
+===================== */
+
+.infos{
+
+    width:100%;
+
+}
+
+.infos h2{
+
+    color:#003b80;
+
+    font-size:28px;
+
+    margin-bottom:8px;
+
+}
+
+.infos p{
+
+    color:#444;
+
+    font-size:15px;
+
+    margin:8px 0;
+
+    line-height:1.6;
+
+}
+
+.infos hr{
+
+    margin:15px 0;
+
+    border:none;
+
+    height:2px;
+
+    background:#003b80;
+
+}
+
+/* =====================
+         LIENS
+===================== */
+
+a{
+
+    color:#0057b8;
+
+    text-decoration:none;
+
+    font-weight:600;
+
+}
+
+a:hover{
+
+    color:#0095ff;
+
+    text-decoration:underline;
+
+}
+
+/* =====================
+        LOGO
+===================== */
+
+.logo{
+
+    width:160px;
+
+    text-align:center;
+
+}
+
+.logo img{
+
+    width:110px;
+
+    height:auto;
+
+}
+
+/* =====================
+      RESPONSIVE
+===================== */
+
+@media screen and (max-width:768px){
+
+.signature{
+
+    width:100%;
+
+}
+
+.signature table,
+.signature tr,
+.signature td{
+
+    display:block;
+
+    width:100%;
+
+    text-align:center;
+
+}
+
+.photo{
+
+    padding-top:30px;
+
+}
+
+.logo{
+
+    padding-bottom:30px;
+
+}
+
+.logo img{
+
+    width:90px;
+
+}
+
+}
